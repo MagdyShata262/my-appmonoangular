@@ -1,2 +1,12 @@
 autoInstallPeers: true
+
+ignoredBuiltDependencies:
+  - '@swc/core'
+  - cypress
+  - esbuild
+  - lmdb
+  - msgpackr-extract
+  - nx
+  - unrs-resolver
+
 strictPeerDependencies: false
